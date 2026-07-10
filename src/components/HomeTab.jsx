@@ -22,7 +22,7 @@ export default function HomeTab() {
 
         <div className="mt-12 grid gap-6 border-t border-academic-border pt-8 sm:grid-cols-2 lg:grid-cols-5">
           {[
-            ['Trường', 'ULIS - VNU'],
+            ['Trường', 'Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội'],
             ['Ngành', 'Ngôn ngữ và Văn Hóa Anh'],
             ['Học phần', 'Công nghệ số & Ứng dụng AI'],
             ['Sinh viên', student.name],
@@ -53,7 +53,7 @@ export default function HomeTab() {
                     className="h-full w-full object-cover object-[58%_center]"
                   />
                   <figcaption className="absolute bottom-3 left-3 rounded-md bg-white/95 px-3 py-2 text-[11px] font-bold text-academic-strong shadow-sm backdrop-blur-sm">
-                    Hương Giang
+                    Nguyễn Nhật Thăng
                   </figcaption>
                 </div>
               </figure>
