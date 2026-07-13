@@ -23,10 +23,10 @@ export default function HomeTab() {
         <div className="mt-12 grid gap-6 border-t border-academic-border pt-8 sm:grid-cols-2 lg:grid-cols-5">
           {[
             ['Trường', 'Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội'],
-            ['Ngành', 'Ngôn ngữ và Văn Hóa Anh'],
-            ['Học phần', 'Công nghệ số & Ứng dụng AI'],
+            ['Ngành', 'Ngôn ngữ Anh'],
+            ['Học phần', 'Nhập môn công nghệ số và ứng dụng trí tuệ nhân tạo'],
             ['Sinh viên', student.name],
-            ['Mã sinh viên', "25042403"],
+            ['Mã sinh viên', "25041053"],
           ].map(([label, value]) => (
             <div key={label}>
               <span className="section-kicker">{label}</span>
@@ -74,7 +74,7 @@ export default function HomeTab() {
           <article data-reveal className="reveal soft-card hover-lift rounded-2xl bg-white p-7">
             <Languages className="text-academic-strong" size={25} />
             <span className="section-kicker mt-6 block">Global learning</span>
-            <h3 className="mt-2 text-xl font-bold">Ngôn ngữ và Văn Hóa Anh</h3>
+            <h3 className="mt-2 text-xl font-bold">Ngôn ngữ và Văn hóa Anh</h3>
             <p className="mt-3 text-sm leading-6 text-academic-muted">
               Học ngôn ngữ là quá trình đi từ cách dùng từ, đặt câu đến việc hiểu con người và văn hóa phía sau ngôn ngữ đó. Khi có nền tảng văn hóa, việc giao tiếp trở nên tự nhiên và có chiều sâu hơn.
             </p>

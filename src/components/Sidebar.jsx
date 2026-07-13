@@ -31,7 +31,7 @@ export default function Sidebar({ activeTab, setActiveTab, isMobileOpen, setIsMo
             </div>
             <div>
               <h2 className="text-xl font-bold text-academic-ink leading-tight">Nguyễn Nhật Thăng</h2>
-              <span className="text-xs text-academic-strong font-medium">Ngôn ngữ và Văn Hóa Anh</span>
+              <span className="text-xs text-academic-strong font-medium">Ngôn ngữ và Văn hóa Anh</span>
               <span className="block text-[11px] text-academic-muted mt-0.5">ULIS - VNU</span>
             </div>
           </div>

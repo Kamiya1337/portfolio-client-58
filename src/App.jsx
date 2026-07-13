@@ -81,7 +81,7 @@ export default function App() {
           <p className="text-sm text-academic-muted">Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội</p>
           <div className="flex items-center gap-2 text-xs text-academic-muted">
             <BookOpenText size={14} className="text-academic-accent" />
-            <span>Ngôn ngữ và Văn Hóa Anh · ULIS - VNU</span>
+            <span>Khoa Ngôn ngữ và Văn hóa Anh · ULIS - VNU</span>
           </div>
           <p className="mt-5 border-t border-academic-border/60 pt-5 text-xs text-academic-muted">
             English Language & Culture Learning Portfolio · 2025-2026
