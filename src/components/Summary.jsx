@@ -1,4 +1,4 @@
-import { Quote } from 'lucide-react';
+import { Quote, Sparkles, FolderTree, ShieldCheck } from 'lucide-react';
 
 export default function Summary() {
   return (
@@ -19,6 +19,54 @@ Qua học phần này, em học được cách tổ chức tài liệu rõ ràng
 Việc làm portfolio bằng web cũng giúp em luyện thêm kỹ năng trình bày sản phẩm số: sắp xếp bố cục, chia nội dung, gắn link báo cáo và làm sao để người xem dễ theo dõi."`}
         </p>
       </article>
+
+      <section data-reveal className="reveal space-y-6">
+        <div className="max-w-3xl">
+          <span className="section-kicker">Key Takeaways</span>
+          <h3 className="text-2xl font-extrabold tracking-tight md:text-3xl text-academic-ink">Những điểm tâm đắc nhất</h3>
+          <p className="text-sm text-academic-muted">
+            Những giá trị sâu sắc và thay đổi tích cực trong tư duy sau khi hoàn thành học phần.
+          </p>
+        </div>
+
+        <div className="grid gap-6 md:grid-cols-3">
+          <article className="soft-card hover-lift rounded-2xl bg-white p-6 border border-academic-border flex flex-col justify-between">
+            <div>
+              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-academic-ivory text-academic-strong ring-1 ring-academic-border/50">
+                <Sparkles size={22} />
+              </span>
+              <h4 className="mt-4 font-bold text-base text-academic-ink">Làm chủ Prompt & Tư duy AI</h4>
+              <p className="mt-3 text-justify text-xs leading-6 text-academic-muted">
+                Từ việc đặt câu hỏi ngẫu nhiên sang cách viết prompt có cấu trúc (Role-Context-Task-Format). Điều này giúp khai thác tối đa trợ lý AI trong nghiên cứu văn hóa và cải thiện kỹ năng ngôn ngữ một cách chọn lọc.
+              </p>
+            </div>
+          </article>
+
+          <article className="soft-card hover-lift rounded-2xl bg-white p-6 border border-academic-border flex flex-col justify-between">
+            <div>
+              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-academic-ivory text-academic-strong ring-1 ring-academic-border/50">
+                <FolderTree size={22} />
+              </span>
+              <h4 className="mt-4 font-bold text-base text-academic-ink">Quản lý dữ liệu khoa học</h4>
+              <p className="mt-3 text-justify text-xs leading-6 text-academic-muted">
+                Thay đổi thói quen lưu trữ file tự do bằng việc xây dựng sơ đồ thư mục có hệ thống và quy tắc đặt tên file rõ ràng, không dấu, dùng gạch dưới. Đây là kỹ năng nền tảng giúp tổ chức cuộc sống và học tập số hiệu quả.
+              </p>
+            </div>
+          </article>
+
+          <article className="soft-card hover-lift rounded-2xl bg-white p-6 border border-academic-border flex flex-col justify-between">
+            <div>
+              <span className="flex h-11 w-11 items-center justify-center rounded-xl bg-academic-ivory text-academic-strong ring-1 ring-academic-border/50">
+                <ShieldCheck size={22} />
+              </span>
+              <h4 className="mt-4 font-bold text-base text-academic-ink">Liêm chính học thuật & CRAAP</h4>
+              <p className="mt-3 text-justify text-xs leading-6 text-academic-muted">
+                Ý thức rõ việc bảo mật thông tin cá nhân và trách nhiệm đạo đức khi sử dụng AI. Việc kết hợp quy tắc CRAAP để đánh giá nguồn thông tin giúp học tập chủ động và duy trì tính liêm chính cao nhất.
+              </p>
+            </div>
+          </article>
+        </div>
+      </section>
 
       <div className="grid gap-6 md:grid-cols-2">
         <article data-reveal className="reveal soft-card hover-lift rounded-2xl bg-white p-7">

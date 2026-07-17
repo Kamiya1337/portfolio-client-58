@@ -1,5 +1,5 @@
 import { portfolioData } from '../data/portfolioData';
-import { Languages, Quote, Sparkles } from 'lucide-react';
+import { Languages, Quote, Sparkles, Compass, Music, Utensils, Target } from 'lucide-react';
 import avatarImage from '../../docs/avatar.png';
 
 export default function HomeTab() {
@@ -94,6 +94,84 @@ export default function HomeTab() {
               “Công nghệ không thay thế quá trình tự học, nhưng nếu được sử dụng một cách tỉnh táo, nó có thể giúp người học hiểu vấn đề nhanh hơn, chủ động hơn và biết nhìn lại cách mình học.”
             </p>
           </blockquote>
+        </div>
+      </section>
+
+      <section id="dinh-huong-muc-tieu" className="section-anchor grid items-stretch gap-6 lg:grid-cols-12">
+        <div data-reveal className="reveal soft-card hover-lift relative overflow-hidden rounded-3xl bg-white p-8 lg:col-span-7">
+          <div className="absolute -right-12 -top-12 h-44 w-44 rounded-full border border-academic-border/30 bg-academic-ivory/40" />
+          <div className="relative flex h-full flex-col justify-between">
+            <div>
+              <div className="flex items-center gap-2.5">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-academic-ivory text-academic-strong ring-1 ring-academic-border/50">
+                  <Compass size={20} />
+                </span>
+                <span className="section-kicker">Career Path</span>
+              </div>
+              <h2 className="mt-5 text-2xl font-extrabold text-academic-ink md:text-3xl">Định hướng phát triển bản thân</h2>
+              <p className="mt-6 text-justify text-sm leading-8 text-academic-muted md:text-base">
+                Trong tương lai, em mong muốn <strong className="font-semibold text-academic-ink">xây dựng sự nghiệp trong môi trường quốc tế</strong>, nơi tiếng Anh không chỉ là phương tiện giao tiếp mà còn là công cụ để <strong className="font-semibold text-academic-ink">kết nối văn hóa, thúc đẩy hợp tác</strong> và tạo ra cơ hội phát triển.
+              </p>
+              <p className="mt-4 text-justify text-sm leading-8 text-academic-muted md:text-base">
+                Em không giới hạn bản thân trong những công việc gắn liền với chuyên ngành ngôn ngữ mà mong muốn mở rộng sang các lĩnh vực như <strong className="font-semibold text-academic-ink">marketing, truyền thông, nhân sự hoặc quản lý dự án quốc tế</strong>.
+              </p>
+              <p className="mt-4 text-justify text-sm leading-8 text-academic-muted md:text-base">
+                Em tin rằng lợi thế của sinh viên Ngôn ngữ Anh nằm ở <strong className="font-semibold text-academic-ink">tư duy linh hoạt, kỹ năng giao tiếp</strong> và khả năng làm việc hiệu quả với những con người đa văn hóa. Bằng việc tích lũy kinh nghiệm thực tế, em hy vọng sẽ trở thành một nhân sự có năng lực chuyên môn, <strong className="font-semibold text-academic-ink">tư duy toàn cầu</strong> và khả năng thích ứng cao.
+              </p>
+            </div>
+          </div>
+        </div>
+
+        <div className="grid gap-6 sm:grid-cols-1 lg:col-span-5">
+          <article data-reveal className="reveal soft-card hover-lift rounded-3xl bg-white p-8 flex flex-col justify-between">
+            <div>
+              <div className="flex items-center gap-2.5">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-academic-ivory text-academic-strong ring-1 ring-academic-border/50">
+                  <Target size={20} />
+                </span>
+                <span className="section-kicker">Learning Goals</span>
+              </div>
+              <h3 className="mt-5 text-2xl font-extrabold text-academic-ink">Mục tiêu học tập</h3>
+              <ul className="mt-6 space-y-4">
+                {student.learningGoals.map((goal, idx) => (
+                  <li key={idx} className="group flex items-start gap-3 rounded-xl border border-academic-border/30 bg-academic-background/40 p-3.5 transition-all hover:border-academic-strong hover:bg-academic-ivory">
+                    <span className="flex h-6 w-6 shrink-0 items-center justify-center rounded-full bg-academic-accent/20 text-academic-strong group-hover:bg-academic-strong group-hover:text-white transition-colors duration-200">
+                      <span className="text-xs font-bold">{idx + 1}</span>
+                    </span>
+                    <span className="text-sm font-semibold leading-relaxed text-academic-ink">{goal}</span>
+                  </li>
+                ))}
+              </ul>
+            </div>
+          </article>
+
+          <article data-reveal className="reveal soft-card hover-lift rounded-3xl bg-academic-ivory p-8">
+            <span className="section-kicker block">Interests & Hobbies</span>
+            <h3 className="mt-3 text-2xl font-extrabold text-academic-ink">Sở thích cá nhân</h3>
+            <p className="mt-3 text-sm text-academic-muted">
+              Những thói quen và hoạt động giúp tái tạo năng lượng sau giờ học.
+            </p>
+            <div className="mt-6 flex flex-wrap gap-4">
+              <div className="flex items-center gap-3 rounded-2xl border border-academic-border bg-white px-5 py-4 shadow-sm hover:border-academic-strong transition-all duration-200 hover:-translate-y-0.5">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-academic-blush text-academic-strong">
+                  <Music size={20} />
+                </span>
+                <div>
+                  <h4 className="text-sm font-bold text-academic-ink">Nghe nhạc</h4>
+                  <p className="text-[11px] text-academic-muted">Thư giãn & tập trung</p>
+                </div>
+              </div>
+              <div className="flex items-center gap-3 rounded-2xl border border-academic-border bg-white px-5 py-4 shadow-sm hover:border-academic-strong transition-all duration-200 hover:-translate-y-0.5">
+                <span className="flex h-10 w-10 items-center justify-center rounded-xl bg-academic-blush text-academic-strong">
+                  <Utensils size={20} />
+                </span>
+                <div>
+                  <h4 className="text-sm font-bold text-academic-ink">Nấu ăn</h4>
+                  <p className="text-[11px] text-academic-muted">Sáng tạo & tỉ mỉ</p>
+                </div>
+              </div>
+            </div>
+          </article>
         </div>
       </section>
 

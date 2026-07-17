@@ -7,7 +7,14 @@ export const portfolioData = {
     major: "Ngôn ngữ và Văn hóa Anh",
     university: "Trường Đại học Ngoại ngữ - Đại học Quốc gia Hà Nội (ULIS - VNU)",
     bio: "Portfolio học tập ghi lại quá trình ứng dụng công nghệ số và AI trong việc tổ chức tài liệu, tìm kiếm thông tin, trình bày sản phẩm học thuật và khám phá văn hóa Anh.",
-    skills: ["English Language", "English Culture", "Digital Literacy", "AI-assisted Learning", "Academic Research", "Intercultural Communication"]
+    skills: ["English Language", "English Culture", "Digital Literacy", "AI-assisted Learning", "Academic Research", "Intercultural Communication"],
+    hobbies: ["Nghe nhạc", "Nấu ăn"],
+    learningGoals: [
+      "Đạt IELTS 8.0, HSK 3",
+      "Kỹ năng giao tiếp tốt",
+      "Đạt học bổng khuyến khích học tập vào các kỳ học tiếp theo"
+    ],
+    orientation: "Trong tương lai, em mong muốn xây dựng sự nghiệp trong môi trường quốc tế, nơi tiếng Anh không chỉ là phương tiện giao tiếp mà còn là công cụ để kết nối văn hóa, thúc đẩy hợp tác và tạo ra cơ hội phát triển. Em không giới hạn bản thân trong những công việc gắn liền với chuyên ngành ngôn ngữ mà mong muốn mở rộng sang các lĩnh vực như marketing, truyền thông, nhân sự hoặc quản lý dự án quốc tế. Em tin rằng lợi thế của sinh viên Ngôn ngữ Anh không chỉ nằm ở khả năng sử dụng ngoại ngữ mà còn ở tư duy linh hoạt, kỹ năng giao tiếp và khả năng làm việc hiệu quả với những con người đến từ nhiều nền văn hóa khác nhau. Bằng việc không ngừng học hỏi và tích lũy kinh nghiệm thực tế, em hy vọng sẽ trở thành một nhân sự có năng lực chuyên môn, tư duy toàn cầu và khả năng thích ứng với những thay đổi của thị trường lao động."
   },
   overview: [
     { id: 1, title: "Quản lý dữ liệu", desc: "Máy tính, tệp và thư mục", icon: FolderTree },

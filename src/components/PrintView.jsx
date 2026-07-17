@@ -48,8 +48,22 @@ export default function PrintView() {
             <div className="col-span-2 border-t border-slate-100 pt-2 mt-1">
               <p className="text-justify leading-relaxed"><strong>Giới thiệu bản thân:</strong> {student.bio}</p>
             </div>
-            <div className="col-span-2 pt-1">
+            <div className="col-span-2 border-t border-slate-100 pt-2 mt-1">
+              <p className="text-justify leading-relaxed"><strong>Định hướng phát triển:</strong> {student.orientation}</p>
+            </div>
+            <div className="col-span-2 pt-1 border-t border-slate-100">
               <p><strong>Kỹ năng cốt lõi:</strong> {student.skills?.join(' • ')}</p>
+            </div>
+            <div className="col-span-2 pt-1">
+              <p><strong>Sở thích:</strong> {student.hobbies?.join(' • ')}</p>
+            </div>
+            <div className="col-span-2 pt-2 border-t border-slate-100">
+              <p className="font-bold">Mục tiêu học tập:</p>
+              <ul className="list-decimal pl-5 mt-1 space-y-1">
+                {student.learningGoals?.map((goal, idx) => (
+                  <li key={idx}>{goal}</li>
+                ))}
+              </ul>
             </div>
           </div>
         </div>
@@ -166,6 +180,14 @@ export default function PrintView() {
             VI. Tổng kết thu hoạch và Cam kết Liêm chính học thuật
           </h3>
           <div className="space-y-4 text-sm text-justify leading-relaxed">
+            <div className="border border-slate-200 p-4 rounded-lg bg-white">
+              <strong className="text-slate-800 text-sm block mb-2">Những điểm tâm đắc nhất trong học phần:</strong>
+              <ul className="list-disc pl-5 space-y-2 text-xs text-slate-700">
+                <li><strong>Làm chủ Prompt & Tư duy AI:</strong> Từ việc đặt câu hỏi ngẫu nhiên sang cách viết prompt có cấu trúc (Role-Context-Task-Format). Điều này giúp khai thác tối đa trợ lý AI trong nghiên cứu văn hóa và cải thiện kỹ năng ngôn ngữ một cách chọn lọc.</li>
+                <li><strong>Quản lý dữ liệu khoa học:</strong> Thay đổi thói quen lưu trữ file tự do bằng việc xây dựng sơ đồ thư mục có hệ thống và quy tắc đặt tên file rõ ràng, không dấu, dùng gạch dưới. Đây là kỹ năng nền tảng giúp tổ chức cuộc sống và học tập số hiệu quả.</li>
+                <li><strong>Liêm chính học thuật & CRAAP:</strong> Ý thức rõ việc bảo mật thông tin cá nhân và trách nhiệm đạo đức khi sử dụng AI. Việc kết hợp quy tắc CRAAP để đánh giá nguồn thông tin giúp học tập chủ động và duy trì tính liêm chính cao nhất.</li>
+              </ul>
+            </div>
             <p>
               Quá trình tham gia học phần và chủ động hoàn thành hệ thống bài tập thành phần này đã giúp bản thân trang bị được một tư duy số vững vàng và hệ thống hóa năng lực làm việc hiệu quả trong môi trường học thuật đại học. Các bài học thực tế, đặc biệt là tư duy tương tác hiệu quả với AI tạo sinh (Prompt Engineering) và quy tắc bảo mật an toàn thông tin, đã làm thay đổi hoàn toàn cách tiếp cận công nghệ của bản thân, biến công cụ AI thành người trợ lý đắc lực đồng hành cùng quá trình học tập kỹ thuật lâu dài.
             </p>
